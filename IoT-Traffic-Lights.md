@@ -22,11 +22,13 @@ The following video provides an easy-to-follow setup of the Hue Bridge (only 0:0
 ### Step 2: Identify the IP Address of the Bridge Network
 This can either be found by
 * Using the broker server discover process by accessing the link at: https://discovery.meethue.com/
+* Using the Philip's Hue Mobile App: https://user-images.githubusercontent.com/2449346/160029425-2c0b8b0b-bd74-4860-bc24-1ab4b4319e3c.mp4
 
-Using the Philip's Hue Mobile App:
+NOTE: The IP address retrieved will be used for the HUE_DOMAIN environment variable.
 
-https://user-images.githubusercontent.com/2449346/159827399-ae7a3ed6-5554-41c1-ba1c-9cae864427b5.MP4
+### Step 3: Create an Authorized User to allow for communication with Philip's devices
 
+NOTE: The identifier for the newly created authorized user will be used for the HUE_USER environment variable.  The Philip's device that will be used with this application will have an identifier that will be used for the HUE_LIGHT_ID environment variable.
 
 Running through the guide will assist you in creating a new user to be able to interface with Philip's Hue API.  Once you've obtained the user identifier as per the guide, replace the value in `docker-compose.yaml` for **HUE_USER**.  To obtain the **HUE_DOMAIN** value, paste this URL into the browser to obtain the IP address of the Hue Bridge: https://discovery.meethue.com/.  Finally, to obtain the light identifier for the device you would like to use with IoT Traffic Lights, paste this URL into the browser: 
 
