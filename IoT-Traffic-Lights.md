@@ -25,7 +25,7 @@ You should be able to find the desired lighting device assigned to an integer va
 
 Once the **HUE_DOMAIN**, **HUE_USER**, and the **HUE_LIGHT_ID** have been obtained and assigned in `docker-compose.yaml`, you are now ready to run the application.
 
-### Setup: Video Walkthrough
+### Video Walkthrough
 #### Step 1: Connect the Hue Bridge with your Philip's Lights
 The following video provides an easy-to-follow setup of the Hue Bridge (only 0:00 - 9:00 required): https://www.youtube.com/watch?v=TL-K4Gm0fis
 
